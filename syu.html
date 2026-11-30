@@ -30,12 +30,9 @@
             width: 120px;
             height: 120px;
             border-radius: 28px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 52px;
+            object-fit: cover;
             margin: 0 auto 24px;
+            display: block;
             box-shadow: 0 20px 60px rgba(102, 126, 234, 0.4);
         }
 
@@ -124,7 +121,8 @@
 </head>
 <body>
     <div class="container">
-        <div class="kuyuyin.jpg"></div>
+        <!-- ✅ 改好了：用 img 标签显示你的图标 -->
+        <img src="kuyuyin.jpg" alt="ku语音" class="logo">
 
         <h1>ku语音</h1>
         <p class="slogan">让每一次对话，都有回响</p>
